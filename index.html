@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scene To Be Fair</title>
+  <style>
+    *, *::before, *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+      background: #0a0a0a;
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      gap: 2rem;
+    }
+
+    .logo {
+      width: min(80vw, 680px);
+      height: auto;
+      display: block;
+    }
+
+    .email {
+      font-family: 'Courier New', Courier, monospace;
+      font-size: clamp(0.65rem, 1.5vw, 0.85rem);
+      letter-spacing: 0.25em;
+      text-transform: lowercase;
+      color: rgba(255, 255, 255, 0.4);
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <img class="logo" src="STBF-LOGO.png" alt="Scene To Be Fair">
+  <a class="email" href="mailto:info@scenetobefair.com">info@scenetobefair.com</a>
+</body>
+</html>
